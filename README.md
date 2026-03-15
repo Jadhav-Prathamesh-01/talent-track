@@ -2,42 +2,31 @@
 
 <div align="center">
 	<img src="public/talentrack-logo.svg" alt="TalentTrack Banner" width="760" />
-
-	<br />
-	<br />
-
-	<img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" alt="Next.js" />
-	<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-	<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-	<img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-	<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-	<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
-	<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-	<img src="https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge" alt="Lottie" />
-
-	<h3 align="center">Smart Hiring Dashboard with Role-Based Access</h3>
-
-	<p align="center">
-		TalentTrack is a full-stack recruitment management app built with Next.js App Router and MongoDB.
-		It includes secure authentication, role-based navigation, candidate registration workflows, and an admin dashboard for hiring insights.
-	</p>
+	<div>
+		<img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+		<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+		<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+		<img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+		<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+		<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+		<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+		<img src="https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge" alt="Lottie" />
+	</div>
 </div>
 
 ---
 
 ## Table of Contents
 
-1. Introduction
-2. Core Features
-3. Tech Stack
-4. Project Screens & Media
-5. Folder Structure
-6. API Overview
-7. Environment Variables
-8. Quick Start
-9. Authentication & Roles
-10. Deployment
-11. Future Improvements
+1. [Introduction](#introduction)
+2. [Core Features](#core-features)
+3. [Tech Stack](#tech-stack)
+4. [Project Screens & Media](#project-screens--media)
+5. [Folder Structure](#folder-structure)
+6. [API Overview](#api-overview)
+7. [Environment Variables](#environment-variables)
+8. [Quick Start](#quick-start)
+9. [Authentication & Roles](#authentication--roles)
 
 ## Introduction
 
@@ -100,16 +89,6 @@ The current auth model supports two roles:
 - Cookie-based auth session
 
 ## Project Screens & Media
-
-### Brand Banner (Logo)
-<div align="center">
-	<img src="public/talentrack-logo.svg" alt="TalentTrack Logo" width="560" />
-</div>
-
-### Product Walkthrough Video
-<div align="center">
-	<video src="public/candidate.mp4" controls width="820"></video>
-</div>
 
 ### Candidate Section Visual
 <div align="center">
@@ -232,29 +211,8 @@ curl -X POST http://localhost:3000/api/auth/seed-admin
 - Logged in user: Add Candidate visible
 - Logged in admin: Add Candidate + Dashboard visible
 
-## Deployment
-
-TalentTrack can be deployed on Vercel.
-
-1. Push repo to GitHub
-2. Import project in Vercel
-3. Add environment variables:
-	 - MONGODB_URI
-	 - JWT_SECRET
-4. Deploy
-
-For other platforms, ensure Node.js support and set the same env variables.
-
-## Future Improvements
-
-- Replace client-side auth checks with middleware-based route protection
-- Add forgot-password and email verification flow
-- Add pagination and filters on dashboard candidate table
-- Add form-level validation schema (Zod/Yup)
-- Add audit logs and admin activity history
-
 ---
 
 <div align="center">
-	Built for fast, structured, and role-aware hiring workflows.
+	Built with ❤️ for fast, structured, and role-aware hiring workflows.
 </div>
